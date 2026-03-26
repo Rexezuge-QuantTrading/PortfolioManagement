@@ -31,7 +31,7 @@ pyquery==2.0.1
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.1
 pywinauto==0.6.6
-requests==2.32.5
+requests==2.33.0
 s3transfer==0.16.0
 six==1.17.0
 starlette==0.52.1
